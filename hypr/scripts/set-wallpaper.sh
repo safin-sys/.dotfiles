@@ -16,14 +16,14 @@ if [ ! -f "$CACHE" ]; then
 fi
 
 # Build rofi entries with icons
-ROFI_INPUT="🎲 Random Wallpaper\0icon\x1fpreferences-desktop-wallpaper\n"
+ROFI_INPUT=("🎲 Random Wallpaper\0icon\x1fpreferences-desktop-wallpaper")
 
 while IFS= read -r img; do
   name="$(basename "$img")"
-  ROFI_INPUT+="${name}\0icon\x1f${img}\n"
+  ROFI_INPUT+=("${name}\0icon\x1f${img}")
 done <"$CACHE"
 
-SELECTED=$(echo -e "$ROFI_INPUT" | rofi -dmenu -theme wallpaper -p "$CURRENT_WP")
+SELECTED=$(printf '%b\n' "${ROFI_INPUT[@]}" | rofi -dmenu -show-icons -theme "$HOME/.config/rofi/wallpaper.rasi")
 
 [ -z "$SELECTED" ] && exit 0
 

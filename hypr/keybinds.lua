@@ -22,7 +22,7 @@ hl.bind(mainMod .. " + SHIFT + O", hl.dsp.window.set_prop({
     value = "toggle",
     window = "activewindow"
 }))
-hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("bash -c 'killall -q waybar; sleep 0.5; waybar & disown'"))
+hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("bash -c 'killall -q quickshell; sleep 0.5; quickshell & disown'"))
 hl.bind(mainMod .. " + D", hl.dsp.window.pseudo())
 
 -- Move focus

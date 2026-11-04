@@ -2,7 +2,7 @@
 
 options="Power Off\nRestart\nSleep\nReboot to BIOS\nReboot to Windows"
 
-choice=$(echo -e "$options" | rofi -dmenu -i -p "Power")
+choice=$(echo -e "$options" | rofi -dmenu -i -theme "$HOME/.config/rofi/power.rasi")
 
 case "$choice" in
 "Power Off")

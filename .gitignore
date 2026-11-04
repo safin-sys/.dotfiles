@@ -5,8 +5,14 @@
 !waybar/
 !waybar/**
 
+!quickshell/
+!quickshell/**
+
 !kitty/
 !kitty/**
+
+!ghostty/
+!ghostty/**
 
 !hypr/
 !hypr/**
@@ -17,7 +23,7 @@
 !fish/functions/fpv.fish
 
 !rofi/
-!rofi/app.rasi
+!rofi/*.rasi
 
 !starship.toml
 

@@ -1,0 +1,14 @@
+font-family = MonoLisa Nerd Font Mono
+font-size = 14
+font-style-bold = Bold
+font-style-italic = Italic
+font-style-bold-italic = Bold Italic
+adjust-cell-height = 30%
+
+window-decoration = false
+window-padding-x = 16
+window-padding-y = 16
+
+theme = TokyoNight Night
+
+custom-shader = ../ghostty/shaders/cursor_warp.glsl 

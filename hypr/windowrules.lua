@@ -1,8 +1,10 @@
+-- Ignore maximize requests from all apps, so new windows tile normally
 hl.window_rule({
-    name = "suppress_event maximize",
+    name = "suppress-maximize-events",
     match = {
         class = ".*"
-    }
+    },
+    suppress_event = "maximize"
 })
 
 hl.window_rule({
